@@ -1,0 +1,145 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap");
+
+.container {
+  width: 100%;
+  max-height: 1080px;
+  background-image: url("./assets/Main-background.png");
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: cover;
+}
+.back-img img {
+  width: 100%;
+  display: flex;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.nav-logo {
+  display: flex;
+  margin-top: 18px;
+  margin-left: 28px;
+}
+
+nav a {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  text-transform: uppercase;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.nav-buttons {
+  margin-left: 590px;
+  display: flex;
+  gap: 30px;
+
+  a {
+    display: flex;
+    align-items: center;
+  }
+}
+
+.main-title {
+  width: 627px;
+  height: 260px;
+  margin-top: 115px;
+  margin-left: 250px;
+
+  .main-title-h1 {
+    font-family: "Roboto", sans-serif;
+    font-weight: 900;
+    font-size: 45px;
+    text-transform: uppercase;
+    color: #ffffff;
+    
+  }
+
+
+
+
+    .main-button {
+        margin-top: 20px;
+      border-radius: 211px;
+      padding: 20px;
+      width: 200px;
+      height: 60px;
+      background: #dd2242;
+
+      font-family: "DM Sans", sans-serif;
+      font-weight: 700;
+      font-size: 15px;
+      line-height: 150%;
+      cursor: pointer;
+      color: rgba(255, 255, 255, 0.8);
+    }
+  }
+
+.progress {
+  margin-left: 65px;
+  position: relative;
+  top: -300px;
+  width: 30px;
+
+  .progress-bar {
+          width: 30px;
+    img {
+      height: 330px;
+
+    }
+  }
+
+  .progress-info {
+    font-family: "DM Sans", sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    color: #ffffff;
+  }
+
+  h4 {
+    display: inline-block;
+    rotate: -90deg;
+  }
+}
+
+.socials {
+  display: flex;
+  flex-direction: column;
+
+  gap: 10px;
+  margin-left: 58px;
+  margin-top: -210px;
+  text-align: center;
+
+  a {
+    transform: rotate(-90deg);
+    width: 30px;
+
+    text-decoration: none;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 700;
+    font-size: 12px;
+    color: #ffffff;
+  }
+}
+
+
+.information{
+  display: flex;
+
+  .information-cards{
+    display: flex;
+  }
+}
+
+
+.video {
+  margin-left: auto;
+  margin-top: 0;
+}
